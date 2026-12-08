@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "libraries": [
+    {
+      "id": "cs2-lib",
+      "version": "0.1.0",
+      "games": "cs2",
+      "file": "cs2-lib-0.1.0.lbts",
+      "sha256": "f8505bc4b8a5999263402f55eab25fcf25f59d0e0c23d3c16ce8549962374c47",
+      "preset": "cs2-v1.tesa"
+    },
+    {
+      "id": "gta5-lib",
+      "version": "0.1.0",
+      "games": "gta5-enhanced",
+      "file": "gta5-lib-0.1.0.lbts",
+      "sha256": "935e16353a23b3d67d4fcf133908a33e2dcf70142802e4129dcae154b7ce1c9b",
+      "preset": "gta5-enhanced-v1.tesa"
+    }
+  ]
+}
